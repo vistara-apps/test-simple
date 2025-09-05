@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Test Simple",
+    "subtitle": "Built with Zara",
+    "description": "Test Simple is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://testsimple-z0bi.vercel.app",
+    "splashImageUrl": "https://testsimple-z0bi.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://testsimple-z0bi.vercel.app/image.png",
+    "tagline": "Test Simple",
+    "screenshotUrls": [
+      "https://testsimple-z0bi.vercel.app/screenshot.png",
+      "https://testsimple-z0bi.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://testsimple-z0bi.vercel.app/api/webhook"
+  }
+}
